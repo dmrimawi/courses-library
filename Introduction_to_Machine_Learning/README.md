@@ -50,7 +50,7 @@ Course materials will be added to the corresponding week folder as lectures beco
 | **[W6](./W6/)** | 21 & 24 Nov 2026 | **[L11 — Linear Regression: Predicting Continuous Values](./W6/L11_Linear_Regression_Predicting_Continuous_Values.ipynb)** | **[L12 — Understanding Regression Errors and Model Complexity](./W6/L12_Understanding_Regression_Errors_and_Model_Complexity.ipynb)** |
 | **[W7](./W7/)** | 28 Nov & 1 Dec 2026 | **[L13 — Logistic Regression: Learning to Classify](./W7/L13_Logistic_Regression_Learning_to_Classify.ipynb)** | **[L14 — Understanding and Evaluating Classification Models](./W7/L14_Understanding_and_Evaluating_Classification_Models.ipynb)** |
 | **[W8](./W8/)** | 5 & 8 Dec 2026 | **[L15 — K-Nearest Neighbors: Classification Through Similarity](./W8/L15_K_Nearest_Neighbors_Classification_Through_Similarity.ipynb)** | **[L16 — Decision Trees: Learning from Rules and Information](./W8/L16_Decision_Trees_Learning_from_Rules_and_Information.ipynb)** |
-| W9 | 12 & 15 Dec 2026 | L17 — Random Forests: Learning from Multiple Models | L18 — Support Vector Machines and Comparing Classifiers |
+| **[W9](./W9/)** | 12 & 15 Dec 2026 | **[L17 — Random Forests: Learning from Multiple Models](./W9/L17_Random_Forests_Learning_from_Multiple_Models.ipynb)** | L18 — Support Vector Machines and Comparing Classifiers |
 | W10 | 19 & 22 Dec 2026 | L19 — K-Means Clustering: Discovering Hidden Groups | L20 — Evaluating Clusters and Exploring DBSCAN |
 | W11 | 26 & 29 Dec 2026 | L21 — Isolation Forest: Discovering Anomalies in Data | L22 — Learning with Limited Labels: Semi-Supervised and Active Learning |
 | W12 | 2 & 5 Jan 2027 | L23 — Reinforcement Learning: Learning Through Rewards | L24 — Q-Learning: Building Intelligent Agents with Q-Tables |
