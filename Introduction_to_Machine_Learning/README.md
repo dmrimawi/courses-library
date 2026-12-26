@@ -51,13 +51,12 @@ Course materials will be added to the corresponding week folder as lectures beco
 | **[W7](./W7/)** | 28 Nov & 1 Dec 2026 | **[L13 — Logistic Regression: Learning to Classify](./W7/L13_Logistic_Regression_Learning_to_Classify.ipynb)** | **[L14 — Understanding and Evaluating Classification Models](./W7/L14_Understanding_and_Evaluating_Classification_Models.ipynb)** |
 | **[W8](./W8/)** | 5 & 8 Dec 2026 | **[L15 — K-Nearest Neighbors: Classification Through Similarity](./W8/L15_K_Nearest_Neighbors_Classification_Through_Similarity.ipynb)** | **[L16 — Decision Trees: Learning from Rules and Information](./W8/L16_Decision_Trees_Learning_from_Rules_and_Information.ipynb)** |
 | **[W9](./W9/)** | 12 & 15 Dec 2026 | **[L17 — Random Forests: Learning from Multiple Models](./W9/L17_Random_Forests_Learning_from_Multiple_Models.ipynb)** | **[L18 — Support Vector Machines and Comparing Classifiers](./W9/L18_Support_Vector_Machines_and_Comparing_Classifiers.ipynb)** |
-| **[W10](./W10/)** | 19 & 22 Dec 2026 | **[L19 — K-Means Clustering: Discovering Hidden Groups](./W10/L19_K_Means_Clustering_Discovering_Hidden_Groups.ipynb)** | L20 — Evaluating Clusters and Exploring DBSCAN |
-| W11 | 26 & 29 Dec 2026 | L21 — Isolation Forest: Discovering Anomalies in Data | L22 — Learning with Limited Labels: Semi-Supervised and Active Learning |
-| W12 | 2 & 5 Jan 2027 | L23 — Reinforcement Learning: Learning Through Rewards | L24 — Q-Learning: Building Intelligent Agents with Q-Tables |
-| W13 | 9 & 12 Jan 2027 | L25 — The Perceptron: Understanding the First Artificial Neuron | L26 — Learning from Errors: Loss Functions, Delta Rule, and Gradient Descent |
-| W14 | 16 & 19 Jan 2027 | L27 — Multilayer Perceptrons: Building Neural Networks | L28 — Backpropagation: How Neural Networks Actually Learn |
-| W15 | 23 & 26 Jan 2027 | L29 — Training Neural Networks with Keras and Modern Optimizers | L30 — Designing Effective Neural Networks: From MLPs to Deep Learning |
-
+| **[W10](./W10/)** | 19 & 26 Dec 2026 | **[L19 — K-Means Clustering: Discovering Hidden Groups](./W10/L19_K_Means_Clustering_Discovering_Hidden_Groups.ipynb)** | **[L20 — Evaluating Clusters and Exploring DBSCAN](./W10/L20_Evaluating_Clusters_and_Exploring_DBSCAN.ipynb)** |
+| W11 | 29 Dec 2026 & 2 Jan 2027 | L21 — Isolation Forest: Discovering Anomalies in Data | L22 — Learning with Limited Labels: Semi-Supervised and Active Learning |
+| W12 | 5 & 9 Jan 2027 | L23 — Reinforcement Learning: Learning Through Rewards | L24 — Q-Learning: Building Intelligent Agents with Q-Tables |
+| W13 | 12 & 16 Jan 2027 | L25 — The Perceptron: Understanding the First Artificial Neuron | L26 — Learning from Errors: Loss Functions, Delta Rule, and Gradient Descent |
+| W14 | 19 & 23 Jan 2027 | L27 — Multilayer Perceptrons: Building Neural Networks | L28 — Backpropagation: How Neural Networks Actually Learn |
+| W15 | 26 & 30 Jan 2027 | L29 — Training Neural Networks with Keras and Modern Optimizers | L30 — Designing Effective Neural Networks: From MLPs to Deep Learning |
 
 ## Getting started: Python and Jupyter
 
